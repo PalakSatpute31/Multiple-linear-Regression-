@@ -1,5 +1,9 @@
 Multiple Linear Regression (MLR)
 
+<img width="515" height="388" alt="images (3)" src="https://github.com/user-attachments/assets/be0f6248-dbb2-4dc2-8ccc-571210ef54eb" />
+
+
+
 📌 Overview
 
 Multiple Linear Regression (MLR) is a statistical and machine learning technique used to model the linear relationship between a single continuous dependent variable (target) and two or more independent variables (features/predictors). It is an extension of Ordinary Least Squares (OLS) simple linear regression.
